@@ -9,7 +9,7 @@ pipeline {
     }
 
     environment {
-    DOCKER_REPO = 'dradityacr/calculator-jenkins'
+    DOCKER_REPO = 'chiranthr14/calculator-jenkins'
 }
 
 
